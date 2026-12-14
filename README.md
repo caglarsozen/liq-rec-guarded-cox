@@ -104,7 +104,7 @@ MD5    ed19ad4035b799915163897644a8515c
 
 Use the numbered entry points. They source the model with automatic execution disabled, set explicit output profiles, and register the archived ridge-prediction methods for use in an isolated environment. The public loader applies the previously verified bracketed-score CITL correction. It changes the reported intercept only: forecasting fits, calibration maps, probability outputs and deployment decisions are unaffected. Joint calibration intercept/slope diagnostics remain separate.
 
-Interface version **1.0.1** packages the frozen scientific model **4.8.0**; the interface version is not a new forecasting method. See `documentation/METHOD.md` for information flow, `documentation/REPRODUCTION.md` for the complete reproduction scope and `documentation/CODE_REVIEW.md` for the 4 November 2026 code inspection and corrections.
+See `documentation/METHOD.md` for information flow, `documentation/REPRODUCTION.md` for the complete reproduction scope and `documentation/CODE_REVIEW.md` for the 4 November 2026 code inspection and corrections.
 
 ## Interpretation
 
