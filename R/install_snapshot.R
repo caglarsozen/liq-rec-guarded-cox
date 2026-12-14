@@ -24,12 +24,12 @@ liq_install_snapshot <- function(archive,root=getwd()) {
   temp <- tempfile("liq_snapshot_");dir.create(temp)
   on.exit(unlink(temp,recursive=TRUE),add=TRUE)
   entries <- utils::unzip(archive,list=TRUE)$Name
-  nested <- entries[basename(entries)=="Online_Resource_2_Replication.zip"]
+  nested <- entries[basename(entries) %in% c("Online_Resource_2_Revised.zip","Online_Resource_2_Replication.zip")]
   if(length(nested)>1L)stop("Ambiguous replication archive.")
   if(length(nested)==1L) {
     # Extract only this known archive member, using a flat temporary destination.
     utils::unzip(archive,files=nested,exdir=temp,junkpaths=TRUE)
-    archive <- file.path(temp,"Online_Resource_2_Replication.zip")
+    archive <- file.path(temp,basename(nested))
     entries <- utils::unzip(archive,list=TRUE)$Name
   }
   staging <- file.path(temp,"verified");dir.create(staging)

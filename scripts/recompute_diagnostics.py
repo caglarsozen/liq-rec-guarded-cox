@@ -18,7 +18,7 @@ for item in expected:
   raise RuntimeError('Install the exact authorized snapshot before diagnostics: '+item['path'])
 required=['A04_LSI_training_parameters.csv','T01_event_dictionary.csv','frozen_test_predictions.csv','T03_horizon_performance.csv']
 fingerprint={n:hashlib.sha256((P/n).read_bytes()).hexdigest() for n in required}
-fingerprint['source']=hashlib.sha256((R/'LIQ_REC_Fin_Major_Revision_v4_8_0.R').read_bytes()).hexdigest()
+fingerprint['source']=hashlib.sha256((R/'LIQ_REC.R').read_bytes()).hexdigest()
 cache_meta=C/'run_identity.json'
 if cache_meta.exists() and json.loads(cache_meta.read_text())!=fingerprint:
  raise RuntimeError('Cached diagnostics refer to another run. Set LIQ_DIAGNOSTICS_DIR to a fresh directory.')

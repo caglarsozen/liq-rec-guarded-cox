@@ -12,7 +12,7 @@ liq_with_environment <- function(values, code) {
 
 liq_load_model <- function(root=getwd(), stable_citl=TRUE) {
   root <- normalizePath(root, winslash="/", mustWork=TRUE)
-  source_path <- file.path(root, "LIQ_REC_Fin_Major_Revision_v4_8_0.R")
+  source_path <- file.path(root, "LIQ_REC.R")
   if (!file.exists(source_path)) stop("Run from the repository root, or pass root= explicitly.")
   expected <- "ed19ad4035b799915163897644a8515c"
   if (!identical(unname(tools::md5sum(source_path)), expected))

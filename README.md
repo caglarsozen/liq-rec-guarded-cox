@@ -4,6 +4,10 @@
 
 Replication software for **Forecasting Liquidity-Stress Recovery with a Guarded Cox Correction** by **Çağlar Sözen and Mervenur Sözen**.
 
+[Additional analyses and run instructions](revision/) · [Numerical results](reference/revision/)
+
+The full alternative event definition retained Cox across 1,801 test events. In 100 paired simulations the guarded probability rule had lower mean Brier loss than the duration-interaction hazard (0.1565 versus 0.1630). The separate two-predictor experiment reversed this ordering. The revision also reports Abdi and Ranaldo spread estimates, subgroup results and sequential recalibration.
+
 The model estimates recovery of a daily liquidity-stress proxy at 5, 10, 20 and 30 trading sessions. A ridge-regularized offset logistic correction learns from forward Cox predictions. Separate chronological samples calibrate, propose and confirm deployment. The probability rule (LIQ-P) retains Cox when confirmation is insufficient. The ranking rule (LIQ-R) selects scores separately and has no probability-calibration interpretation.
 
 ## Quick start
@@ -56,7 +60,7 @@ Raw Yahoo Finance observations and provider response payloads are not distribute
 The historical entry point verifies all four local input files against the published size/MD5 manifest before estimation, in addition to the model's internal snapshot-lock check. Replacing both observations and their lock cannot redefine the published vintage. Numbered experiment entry points use fixed profiles and temporarily clear inherited alternative membership, metadata and context inputs; the caller's environment is restored afterwards. A different universe or vintage requires a separately documented experiment using the lower-level functions.
 
 ```r
-Sys.setenv(LIQ_SNAPSHOT_ARCHIVE = "C:/path/to/Online_Resource_2_Replication.zip")
+Sys.setenv(LIQ_SNAPSHOT_ARCHIVE = "C:/path/to/Online_Resource_2_Revised.zip")
 source("08_INSTALL_SNAPSHOT.R", encoding = "UTF-8")
 source("05_RUN_MARKET.R", encoding = "UTF-8")
 ```
@@ -67,7 +71,7 @@ The selected historical panel contains 40 exchange-traded funds and 60 equities;
 
 `reference/` contains study-derived forecasts, outcomes, aggregate indices and summary tables. It does not contain provider OHLCV records. The supplied core forecasts allow independent recalculation of the historical Brier scores and AUCs for Cox, the residual, LIQ-P, LIQ-R and horizon logit. The files retain every known 30-session negative.
 
-To redraw the six main figures and coverage figure from their archived numerical records:
+To redraw the six empirical and simulation figures (Figures 2–7) and the supplementary coverage figure from their archived numerical records:
 
 ```sh
 python3 -m pip install -r requirements-figures.txt
@@ -95,7 +99,7 @@ The original R columns `BSS_historical` and `BSS_regime` use the calibrated refe
 
 ## Frozen model and reporting correction
 
-The standalone scientific source `LIQ_REC_Fin_Major_Revision_v4_8_0.R` is preserved byte for byte:
+The standalone scientific source `LIQ_REC.R` is preserved byte for byte:
 
 ```text
 SHA256 9f0d78386a675b9349c3d63d38eddf86d7f855c751e43db9e20756ff2b4d86b3

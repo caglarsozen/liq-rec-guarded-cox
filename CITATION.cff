@@ -1,7 +1,6 @@
 cff-version: 1.2.0
 message: "Please cite this software and identify the exact Git commit used."
 title: "LIQ-REC guarded Cox recovery: replication software"
-version: 1.0.1
 date-released: 2026-11-04
 type: software
 authors:
@@ -18,7 +17,7 @@ url: "https://github.com/caglarsozen/liq-rec-guarded-cox"
 license: MIT
 abstract: >-
   Replication software for Forecasting Liquidity-Stress Recovery with a Guarded
-  Cox Correction. The public interface preserves scientific model 4.8.0 and adds
+  Cox Correction. The public interface preserves scientific model and adds
   safe entry points, a stable calibration-intercept reporting correction,
   verification tools and archived numerical reference records.
 keywords:

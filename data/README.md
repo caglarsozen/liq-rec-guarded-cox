@@ -2,7 +2,7 @@
 
 Historical reproduction uses the preserved 100-asset Yahoo Finance OHLCV snapshot, including VIX as context. Raw provider observations and response payloads are not distributed here. The code is usable for simulations without them.
 
-An authorized holder can install the snapshot from `Online_Resource_2_Replication.zip` or the containing manuscript-package ZIP using `08_INSTALL_SNAPSHOT.R`. This installer accepts local files only, selects four expected members, verifies file sizes and MD5 identities, and preserves any different existing input by stopping before installation. SHA256 identifiers are also provided in `metadata/expected_snapshot.json`.
+An authorized holder can install the snapshot from `Online_Resource_2_Revised.zip` or the containing manuscript-package ZIP using `08_INSTALL_SNAPSHOT.R`. This installer accepts local files only, selects four expected members, verifies file sizes and MD5 identities, and preserves any different existing input by stopping before installation. SHA256 identifiers are also provided in `metadata/expected_snapshot.json`.
 
 Expected local files are:
 

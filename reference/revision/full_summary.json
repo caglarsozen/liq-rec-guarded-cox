@@ -1,0 +1,32 @@
+{
+  "n": 1801,
+  "rate": 0.6224319822320933,
+  "hist": {
+    "CoxResidual_raw": 0.185451614087159,
+    "Cox_raw": 0.18898535436401664,
+    "LIQ_Brier": 0.18898535436401664
+  },
+  "gate": {
+    "proposal": "CoxResidual_cal",
+    "single": "Cox_raw",
+    "selected": "Cox_raw",
+    "delta_Brier": -6.55451723112896e-05,
+    "block_SE": 0.0010392786131842,
+    "n_blocks": 6,
+    "selection_allowed": true,
+    "accepted": false
+  },
+  "sim": {
+    "Cox_raw": 0.16625455673750422,
+    "Hazard_raw": 0.175571736974668,
+    "Historical_cal": 0.20134618076096233,
+    "Interaction": 0.1630482841297059,
+    "LIQ_Brier": 0.1564869997189475,
+    "Logit_raw": 0.15760595544418568,
+    "Regime_cal": 0.1788114704869786
+  },
+  "diff": -0.006561284410758483,
+  "lo": -0.008359997646142156,
+  "hi": -0.0047625711753748095,
+  "error": 9.992007221626409e-16
+}
